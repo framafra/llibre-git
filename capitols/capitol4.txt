@@ -1,0 +1,2 @@
+En este capítol veurem com usar GitHub per a allotjar repositoris
+en remot.
